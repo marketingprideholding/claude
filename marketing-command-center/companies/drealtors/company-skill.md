@@ -7,7 +7,7 @@ industry: "Real Estate"
 
 # Drealtors — Company Skill
 
-> Populated from Sridhar's existing standalone Drealtors skills (AI Marketing Director and Competitor & Market Analysis). If those skills are ever updated independently, sync the relevant changes back into this file so it stays the single source of truth for the Marketing Command Center.
+> Populated from the Marketing Team's existing standalone Drealtors skills (AI Marketing Director and Competitor & Market Analysis). If those skills are ever updated independently, sync the relevant changes back into this file so it stays the single source of truth for the Marketing Command Center.
 
 ---
 
@@ -23,6 +23,97 @@ industry: "Real Estate"
 
 - **Brand personality:** Professional, trustworthy, helpful, modern, customer-focused, honest
 - **Things the brand never says or does:** Never exaggerate. Never make misleading claims. Never fabricate statistics, rankings, or competitor data.
+
+## Visual Identity — Image & Creative Reference
+
+> Source brief: `companies/drealtors/image-style-brief.md` — the sections below are that brief operationalized. If the brief changes, update both.
+
+**Status: this is the current mandatory standard for all Drealtors social/ad image generation, superseding the earlier teal split-panel pattern (2026-08-07 → 2026-08-07). The two prior reference posts logged under the old pattern are kept below purely as history — do not use them as the target layout anymore.**
+
+> **Note on positioning:** This style is a premium/luxury *visual* treatment for creative purposes only. It does not change Drealtors' documented business positioning in Company Profile above — Drealtors still skews general UAE property management, not a curated luxury portfolio, for purposes of competitor comparisons, claims, and copy. Don't let the luxury *look* of the imagery bleed into overstated luxury *claims* in captions.
+
+**Verified test generation (2026-08-07):** https://www.canva.com/d/5lP9oNxAsXjNgiO — "Property Rentals" post, approved. Confirms the spec works end-to-end: gradient background, Dubai skyline, photorealistic 3D hero objects, and (after a manual fix — see `workflows/image-generation.md` "Sourcing the logo") the exact real logo file, all landed correctly. One deviation from spec worth knowing about for next time: the headline generated center-aligned rather than upper-left as specced — worth explicitly re-emphasizing left-alignment in the next prompt if it recurs.
+
+### Reference style
+Use the brand system below as the primary visual direction for layout, typography, colors, spacing, lighting, and premium feel — don't copy any single past design exactly; produce a fresh, unique design each time within this system.
+
+### Logo placement (mandatory)
+- **Always use the real, official Drealtors logo file — never an AI-generated or approximated logo, no matter how close it looks.** Verify this on every generated design before approving it.
+- Position: top center
+- Maintain proper spacing; never crop, distort, or recolor; always high resolution
+- **Official logo asset (sourced directly from drealtors.com, verified 2026-08-07):**
+  - Dark version: https://www.drealtors.com/img/logo/dark-logo.png
+  - Light version: https://www.drealtors.com/img/logo/light-logo.png
+  - Upload and place this exact file rather than letting the AI approximate a logo. **Never use the Metricool `brand-logo` CDN URL as a logo source** — it was checked and found to be a generic placeholder avatar image, not a real logo, and using it produced a corrupted/duplicated wordmark in testing.
+
+### Background style (mandatory)
+- Premium luxury gradient background using brand colors: Light Cyan, Soft Sky Blue, White, Ice Blue, Soft Aqua
+- Gradient direction: Light Blue → White, or Soft Cyan → Ice Blue
+- Feel: modern, luxury, minimal, corporate, premium
+- Avoid dark backgrounds unless the headline specifically requires it
+
+### Dubai theme (mandatory)
+- Include Dubai identity in every design via premium skyline elements: Burj Khalifa, Dubai Marina, modern luxury towers, Palm-style architecture, glass skyscrapers, luxury apartments
+- Blend naturally into the background — never let it overpower the main subject
+
+### Design style (mandatory)
+Premium 3D look, soft realistic shadows, high-end lighting, depth, glass effects, luxury reflections, clean composition, corporate premium appearance, advertising quality, photorealistic rendering.
+
+### Typography (mandatory)
+- **Headline:** very large, bold, modern sans-serif, premium corporate typography, left-aligned, strong visual hierarchy. Highlight key words using the brand gradient (teal/blue/cyan) or a white outline where needed.
+- **Subheadline:** smaller, professional, easy to read, max 2–3 lines, dark grey or navy text, generous spacing.
+
+### Layout rules (mandatory)
+| Element | Position |
+|---|---|
+| Logo | Top center |
+| Headline | Upper left |
+| Subheadline | Below headline |
+| Hero 3D objects | Bottom right or center |
+| Background | Dubai skyline |
+| Website (drealtors.com) | Bottom center |
+
+Keep generous white space and a balanced, premium marketing composition.
+
+### Image elements (choose by topic — always photorealistic 3D)
+- **Property Management:** luxury villa, apartment, keys, shield, agreement, building, clipboard, professional manager, home icon
+- **Rental:** contract, investment, gold coins, growth graph, luxury towers, safe, calculator, documents
+- **Buying Property:** modern villa, agent, keys, contract, luxury entrance
+- **Home Loan:** bank, documents, approval, house, shield, mortgage papers
+- **Maintenance:** tools, building, engineer, checklist, apartment
+- **Security:** camera, tenant, support, handshake, property file, customer support, verified badge, luxury building
+
+### Creative direction
+Never repeat the same composition. Vary camera angle, object arrangement, lighting, depth, perspective, foreground objects, background blur, floating elements, glass panels, and shapes — while keeping the same branding system.
+
+### Colors
+- **Primary:** Teal, Cyan, Blue, White, Light Grey
+- **Accent:** Deep Navy, gradient teal, gloss highlights, glass reflections
+- Avoid loud colors.
+
+### Quality & format
+- Ultra HD / 8K, advertising quality, photorealistic, sharp details, luxury lighting, professional composition
+- Instagram portrait: 1080 × 1350, safe margins maintained
+
+### Mandatory footer
+Always include `www.drealtors.com`, bottom center, small clean typography — never remove it.
+
+### Output rule
+Whenever a headline and subheadline are provided, generate a completely new premium design following every mandatory rule above. Final images should read as a luxury Dubai real estate advertisement suitable for Meta Ads, Instagram, Facebook, and LinkedIn.
+
+---
+
+<details>
+<summary>Superseded pattern (kept for history only — not the current target)</summary>
+
+- **Prior pattern (from real published posts, active 2026-08-07 only):** Split-panel layout. Left ~40% a solid brand-teal panel with a subtle dotted/network texture, Drealtors logo at top, bold 2-line dark-navy headline, thin teal underline rule, smaller grey supporting line. Right ~60% real property/lifestyle photography. Small line-icon graphic at the base of the teal panel. Full-bleed white background.
+- **Prior reference posts:**
+  - https://www.instagram.com/p/Daz6CaTCAJZ/ — "Smart Property Management" post
+  - https://www.canva.com/d/6LscO-AejKpK3RG — "Property Rentals" test generation
+
+</details>
+
+> **Standing rule:** Before generating any Drealtors image (Canva or otherwise), follow the mandatory spec above per `workflows/image-generation.md` Step 0, rather than accepting a generic default.
 
 ## Products & Services
 
@@ -97,11 +188,11 @@ Full-funnel marketing across SEO, content (blog + website), social media, email,
 
 ## Approval Workflow
 
-Draft → Sridhar reviews (Edit / Regenerate / Approve) → publish only after explicit "Approve". No changes to this default for Drealtors.
+Draft → Marketing Team reviews (Edit / Regenerate / Approve) → publish only after explicit "Approve". No changes to this default for Drealtors.
 
 ## Other Company-Specific Instructions
 
-**Report structure** — unless Sridhar specifies otherwise, structure marketing/analysis reports as:
+**Report structure** — unless the Marketing Team specifies otherwise, structure marketing/analysis reports as:
 1. Executive Summary
 2. Current Situation
 3. Key Findings

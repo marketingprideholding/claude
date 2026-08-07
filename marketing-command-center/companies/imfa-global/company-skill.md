@@ -26,6 +26,16 @@ industry: "Financial Education (Forex & Cryptocurrency Trading)"
 - **Brand personality (3-5 adjectives):** Professional, Trustworthy, Educational, Innovative, Results-driven.
 - **Things the brand never says or does:** Never promise guaranteed profits or risk-free trading. Avoid misleading financial claims, sensational headlines, or unrealistic income promises.
 
+## Visual Identity — Image & Creative Reference
+
+- **Established visual pattern (from real published posts):** Not yet established — no reference post has been analyzed and logged yet. Until one is, ask the Marketing Team for a post they consider on-brand (or generate style options and have them pick one) rather than defaulting to a generic template.
+- **Reference posts (source of truth):** [none logged yet — add links here as they're identified, each with the date added]
+- **Colors to use in creatives:** Blue, navy, white, and gold accents (named in Brand Guidelines above — no exact hex codes documented yet; pull them from real brand assets before using, don't guess).
+- **Typography in creatives:** Premium/clean typography per Brand Guidelines above — specific typeface not yet documented.
+- **What to avoid:** Generic default template backgrounds (flat grey fills), cluttered designs, low-quality graphics, off-brand colors.
+
+> **Standing rule:** Before generating any IMFA Global image (Canva or otherwise), check this section per `workflows/image-generation.md` Step 0. Match the blue/navy/white/gold fintech identity above until a reference post establishes a more specific layout pattern — add that pattern here once one exists.
+
 ## Products & Services
 
 - Forex Trading Course – Beginner to advanced Forex trading education.
@@ -109,7 +119,7 @@ All educational and promotional content must comply with Meta advertising polici
 
 ## Approval Workflow
 
-Default: draft → Sridhar reviews (Edit / Regenerate / Approve) → publish only after explicit "Approve".
+Default: draft → Marketing Team reviews (Edit / Regenerate / Approve) → publish only after explicit "Approve".
 
 ## Other Company-Specific Instructions
 
