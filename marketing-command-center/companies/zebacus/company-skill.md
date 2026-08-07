@@ -49,6 +49,7 @@ industry: "Cryptocurrency Exchange / Digital Asset Trading & Mining"
 
 - **Established visual pattern (from real published posts):** Not yet established — no reference post has been analyzed and logged yet. Until one is, ask the Marketing Team for a post they consider on-brand (or generate style options and have them pick one) rather than defaulting to a generic template.
 - **Reference posts (source of truth):** [none logged yet — add links here as they're identified, each with the date added]
+- **Logo asset (verified real file, not a placeholder):** `https://www.zebacus.com/img/logo/header-logo.png?v=47` — provided directly by Sridhar on 2026-08-07. Uploaded to Canva as asset ID `MAHRmmVy8DI`. Upload and place this exact file rather than letting the AI approximate a logo — never use a secondary/CDN source (e.g. Metricool's `brand-logo` URLs) as a stand-in.
 - **Colors to use in creatives:** Primary (CTA) `#00B1BB`, Black `#000000`, White `#FFFFFF`.
 - **Typography in creatives:** montregular (Montserrat-based).
 - **What to avoid:** Generic default template backgrounds (flat grey fills), off-brand colors, cluttered layouts inconsistent with the "clean, modern fintech" identity above.

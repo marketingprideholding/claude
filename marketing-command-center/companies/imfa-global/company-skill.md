@@ -30,6 +30,7 @@ industry: "Financial Education (Forex & Cryptocurrency Trading)"
 
 - **Established visual pattern (from real published posts):** Not yet established — no reference post has been analyzed and logged yet. Until one is, ask the Marketing Team for a post they consider on-brand (or generate style options and have them pick one) rather than defaulting to a generic template.
 - **Reference posts (source of truth):** [none logged yet — add links here as they're identified, each with the date added]
+- **Logo asset (verified real file, not a placeholder):** `https://www.imfaglobal.com/img/logo/imfa-header-logo.svg?v=222` — provided directly by Sridhar on 2026-08-07. Uploaded to Canva as asset ID `MAHRmt6BSTM`. Upload and place this exact file rather than letting the AI approximate a logo — never use a secondary/CDN source (e.g. Metricool's `brand-logo` URLs) as a stand-in.
 - **Colors to use in creatives:** Blue, navy, white, and gold accents (named in Brand Guidelines above — no exact hex codes documented yet; pull them from real brand assets before using, don't guess).
 - **Typography in creatives:** Premium/clean typography per Brand Guidelines above — specific typeface not yet documented.
 - **What to avoid:** Generic default template backgrounds (flat grey fills), cluttered designs, low-quality graphics, off-brand colors.

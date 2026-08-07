@@ -55,8 +55,10 @@ industry: "Cryptocurrency Exchange / Digital Asset Trading"
 
 ## Visual Identity — Image & Creative Reference
 
-- **Established visual pattern (from real published posts):** Not yet established — no reference post has been analyzed and logged yet. Until one is, ask the Marketing Team for a post they consider on-brand (or generate style options and have them pick one) rather than defaulting to a generic template.
-- **Reference posts (source of truth):** [none logged yet — add links here as they're identified, each with the date added]
+- **Established visual pattern (from real published posts):** Set 2026-08-07 (first pattern logged): gradient-background feed graphic (`#1D0365 → #9136DD`, 112°), bold centered white DM Sans headline near the top, amber `#F0B13A` accent underline beneath the headline, a 2x2 grid of minimal white outline icons with short white labels below for multi-point content (e.g. security features), and the UnicoinDCX logo placed top-center on a white rounded plate (~250×130, corner radius ~24px, 20px padding around the logo) — the logo's dark navy/purple wordmark has low contrast directly on the purple gradient, so the white plate is a mandatory part of the pattern, not optional polish. Premium/minimal fintech feel — avoid neon crypto-hype styling or cartoonish icons.
+- **Reference posts (source of truth):**
+  - 2026-08-07 — "Security First" post (Multi-Factor Authentication / Cold Wallet Storage / Insurance Coverage / Compliance First): https://www.canva.com/d/1VJFD-MsUlCtNoH
+- **Logo asset (verified real file, not a placeholder):** `https://www.unicoindcx.com/img/logo/header-logo.png?v=0026` — provided directly by Sridhar on 2026-08-07 (site is not reachable from this environment's network egress for direct sourcing/verification). Uploaded to Canva as asset ID `MAHRmutRumc`.
 - **Colors to use in creatives:** Primary `#9136DD`, Secondary `#1D0365`, gradient `linear-gradient(112deg, #1D0365 0.4%, #9136DD 99.68%)`, Accent `#F0B13A`, White `#FFFFFF` (see full grey scale above).
 - **Typography in creatives:** DM Sans.
 - **What to avoid:** Generic default template backgrounds (flat grey fills), off-brand colors, cluttered layouts inconsistent with the "modern fintech, clean layout, gradients" identity above.
